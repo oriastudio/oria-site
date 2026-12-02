@@ -30,10 +30,11 @@ The headline wraps to two balanced lines at every width. On one line it is
 about 830px wide at 50px, wider than the bowl's open middle, so it would cross
 the arc. “Private space” carries privacy on the page. The approved proof, “Your
 saved history is encrypted on your devices and in your own iCloud.”, moves to
-the description meta tag beside “Powered by Claude”. The encryption promise is
-about saved history; relevant text is processed online for replies and memory.
-No-training and zero retention are separate claims, and this page makes no
-zero-retention promise.
+the description meta tag. The encryption promise is about saved history;
+relevant text is processed online for replies and memory. No-training and zero
+retention are separate claims, and this page makes no zero-retention promise.
+The page names no AI provider (Positioning, adopted November 23, 2026, after
+replies moved from Claude to OpenAI); `tests/provider.test.mts` keeps it so.
 
 [Strategy & Growth → Positioning](https://docs.google.com/document/d/1BsJntIfdSOL09Sxq20P6ioNlvPAE19379mL74HmE8jo/edit?tab=t.f1xtq1ailb5b)
 owns accepted external positioning. Product scope and privacy commitments remain
